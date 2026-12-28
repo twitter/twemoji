@@ -1,4 +1,4 @@
-# Twitter Emoji (Twemoji) [![Build Status](https://travis-ci.org/twitter/twemoji.svg?branch=gh-pages)](https://travis-ci.org/twitter/twemoji)
+# Twitter Emoji (Twemoji) Build Status
 
 A simple library that provides standard Unicode [emoji](https://grokipedia.com/page/Emoji) support across all platforms.
 
